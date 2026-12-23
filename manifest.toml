@@ -7,7 +7,7 @@ name = "TransLite"
 description.en = "Frontend for Google Translate, DeepL, Yandex and DDG"
 description.fr = "Frontend pour Google Translate, DeepL, Yandex et DDG"
 
-version = "2026.11.29~ynh1"
+version = "2026.12.13~ynh1"
 
 maintainers = ["eric_G"]
 
@@ -43,8 +43,8 @@ ram.runtime = "50M"
     [resources.sources]
 
     [resources.sources.main]
-    url = "https://codeberg.org/gospodin/translite/archive/6342184dcb0fd412dce3466c2405dde54592e466.tar.gz"
-    sha256 = "e1cd60d2dbc0a94ce61faf34ec596542eb27e02761b35619826ee56b9af35d07"
+    url = "https://codeberg.org/gospodin/translite/archive/0f25b9522af24152dfb3dc1b3a3bb8bdbe8e86d3.tar.gz"
+    sha256 = "565867c48a9412950cb0bddfb31265558b817d5d8f829b36391b519b2004411b"
 
     autoupdate.strategy = "latest_forgejo_commit"
 
